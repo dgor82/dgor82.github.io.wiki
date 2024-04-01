@@ -11,7 +11,7 @@ echo "gem 'github-pages', group: :jekyll_plugins" >> Gemfile
 ```
 
 3. Create _config.yml with basic theme:
-`echo "theme: minima" > _config.yml`
+- `echo "theme: minima" > _config.yml`
 
 4. Install ruby
 - Check if I have it with `ruby -v`, otherwise install it.
@@ -21,8 +21,7 @@ echo "gem 'github-pages', group: :jekyll_plugins" >> Gemfile
 
 6. Commit and push
 
-
 ## Preview locally
 
-run `bundle exec jekyll serve`
-then preview in browser under `http://localhost:4000 `
+- run `bundle exec jekyll serve`
+- then preview in browser under `http://localhost:4000`
