@@ -17,7 +17,7 @@ echo "gem 'github-pages', group: :jekyll_plugins" >> Gemfile
 - Check if I have it with `ruby -v`, otherwise install it.
 
 5. Install Bundler (manages Ruby gem dependencies)
-`gem install bundler`
+- `gem install bundler`
 
 6. Commit and push
 
