@@ -21,7 +21,8 @@ echo "gem 'github-pages', group: :jekyll_plugins" >> Gemfile
 
 6. Commit and push
 
-## Preview locally
+## Edit & preview locally
 
+- edit this repo in VS Code
 - run `bundle exec jekyll serve`
 - then preview in browser under `http://localhost:4000`
